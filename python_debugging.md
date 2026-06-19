@@ -1,6 +1,6 @@
 # Python Error Tracing & Debugging Utilities
 
-Extracted from `ISMain/utils.py`. These four cooperating functions form a lightweight,
+Extracted from working app. These four cooperating functions form a lightweight,
 zero-dependency tracing toolkit that pinpoints **the exact file, function, and line
 number** responsible for any log message or exception — without manually threading
 context through your code.
@@ -165,7 +165,7 @@ traceback:
 
 ```
 Error: invalid literal for int() with base 10: 'abc'
-C:\Coding\...\ISMain\utils.py:518: Error in generate_date_ranges_from_str():
+C:\Coding\...\main\utils.py:518: Error in generate_date_ranges_from_str():
 current_start = start_date = datetime.strptime(start_date, '%Y-%m-%d')
 ```
 
